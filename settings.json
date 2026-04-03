@@ -1,0 +1,52 @@
+{
+  "bot-account": {
+    "username": "DD",
+    "password": "",
+    "type": "offline"
+  },
+
+  "server": {
+    "ip": "AjgarForce.aternos.me",
+    "port": 26533,
+    "version": "1.21.1"
+  },
+
+  "position": {
+    "enabled": false,
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+
+  "utils": {
+    "auto-auth": {
+      "enabled": false,
+      "password": ""
+    },
+
+    "anti-afk": {
+      "enabled": true,
+      "sneak": false
+    },
+
+    "chat-messages": {
+      "enabled": true,
+      "repeat": true,
+      "repeat-delay": 60,
+
+      "messages": [
+        "Varshil is Rich Boy",
+        "~Manthan is Rich Boy~",
+        "Discrod VC",
+        "Base Coords: 269 69 -192",
+        "163 -34 -248",
+        "Whatsapp",
+        "Yeppp"
+      ]
+    },
+
+    "chat-log": false,
+    "auto-reconnect": true,
+    "auto-reconnect-delay": 10000
+  }
+}
